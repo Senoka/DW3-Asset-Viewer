@@ -1,0 +1,75 @@
+DYNASTY WARRIORS 3: ASSET VIEWER
+
+Look at everything in Dynasty Warriors 3 and Xtreme Legends for the PlayStation 2: fly through the
+23 stages, turn every officer, general, soldier, horse, weapon, building and object around, with all
+their moves, and take any of it out into files for other programs.
+
+NO GAME FILES ARE INCLUDED. You need your own copy:
+    Dynasty Warriors 3: Xtreme Legends, PlayStation 2, American version (SLUS-20617)
+If you like, also:
+    Dynasty Warriors 3, PlayStation 2, American version (SLUS-20277)
+    (adds 94 pictures, most of them title and menu screens)
+Other versions (Europe, Japan) and other games of the series do not work.
+
+STARTING
+1. Unpack the zip and double-click "DW3 Asset Viewer.exe". Nothing to install (Windows 10 or 11).
+2. Click "Choose your copy" and pick your disc image: an .iso or a .chd.
+   You can also drop the file onto the window, or pick SYSTEM.CNF on the disc in your drive.
+3. Click "Show everything".
+
+Your copy is only read, never changed. The program never goes online.
+Leave your copy where it is: the viewer reads from it while you look around.
+Windows may say "Windows protected your PC", because the program is not signed: "More info", "Run anyway".
+The program needs a graphics card with OpenGL 3.3. To choose other discs: "My copy of the game" (F2) on
+the first page. It remembers your choice in %LOCALAPPDATA%\DW3 Asset Viewer.
+
+FINDING SOMETHING
+Type a name ........ search (inside a category: only there)
+Arrows, Enter ...... pick and open
+F3 ................. extract everything on this page
+Esc ................ back; on the first page: close
+
+LOOKING AT A MODEL OR PICTURE
+Drag ............... turn it          Right drag ... move it        Wheel ... nearer / farther
+Left / Right ....... previous / next
+Up / Down .......... its moves (or click one in the list on the right)
+Space .............. stop or go on    S ............ slow motion
+C .................. other colours    V ............ weapon: other kind or hidden
+T .................. turns by itself  P ............ the pictures it is painted with
+X .................. extract / convert (see below)
+G .................. ground           B ............ brightness
+R .................. first view       H ............ hide or show all writing
+F .................. pictures: smooth or sharp dots
+
+FLYING THROUGH A STAGE
+W A S D ............ fly              E / Q ........ up / down
+Hold mouse button .. look around      Shift / Ctrl . fast / slow     Wheel ... flying speed
+R / T .............. start view / from straight above
+B .................. brightness (some battles are at night)
+F .................. fog, as in the game
+Page Up / Down ..... another stage    L ............ another version of this stage
+X .................. extract / convert (see below)
+
+TAKING SOMETHING OUT FOR ANOTHER PROGRAM
+Press X, pick a kind of file and press Enter.
+GLB ........ Blender, Godot, Unreal, web pages. Everything in one file: try this one first
+GLTF ....... the same with its pictures beside it
+FBX ........ Unity, Unreal, Maya, 3ds Max, Roblox and most game tools
+BLEND ...... Blender's own file (made without Blender)
+DAE ........ older programs, and sites that collect game models
+USDZ ....... iPhone, iPad and Mac; film programs
+SMD ........ Garry's Mod, Source Filmmaker, Half-Life (not for stages)
+OBJ, PLY ... open almost everywhere. No bones or moves: people stand as you see them
+STL, 3MF ... 3D printers: the shape alone, or with its pictures. The longest side is 10 cm
+DXF ........ drawing programs such as AutoCAD: the shape alone
+PNG, TGA ... only the pictures painted on it. Pictures can also become DDS, TIFF, BMP, JPG or TM2
+For people and horses M chooses: this move, all moves, or none. DAE and USDZ hold one move.
+The files go to "DW3 Asset Viewer" in your Documents; F chooses another folder, O opens it.
+Nothing is ever written over: the second file gets a number.
+Good to know:
+- Blender may say "Library file, loading empty scene" when it opens a BLEND file. The model is there.
+- The moving water of a stage stands still in the files.
+What you take out is still part of the game: it is for you, please do not put it online.
+
+Made by Senoka with Claude (Anthropic). https://github.com/Senoka/DW3-Asset-Viewer
+A fan project, not connected with or endorsed by KOEI TECMO or Sony.

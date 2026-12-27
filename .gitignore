@@ -1,0 +1,9 @@
+# Made by building, or of the game. None of it belongs here.
+/build/
+*.exe
+*.zip
+*.iso
+*.bin
+*.cue
+*.chd
+*.BNS
